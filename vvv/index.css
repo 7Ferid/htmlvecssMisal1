@@ -1,0 +1,54 @@
+.umumi{
+
+    width:400px;
+    height:700px;
+    position:relative;
+}
+
+
+.kubik{
+    
+   .fa-heart{
+    position:absolute;
+    top:20px;
+    right:0.31px;
+    
+   }
+    width:400px;
+    height:620px;
+   background:rgb(167, 167, 190);
+   padding:15px;
+   border-radius:10px;
+   
+  
+
+    
+}
+.image{
+    width: 400px;
+    height: 300px;
+   
+}
+.yazi2{
+     width: 60px;
+    height: 20px;
+    display: flex;
+    gap:80px;
+
+}
+.for-sale{
+ width: 400px;
+    height: 300px;
+    
+    
+        
+
+}
+.a {
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
